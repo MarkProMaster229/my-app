@@ -1,0 +1,24 @@
+body {
+  background: #111;
+  color: #eee;
+  overflow: hidden;
+}
+
+.UpWindow {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.Window {
+  background: #111;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #333; /* рамка */
+  max-width: 500px;
+  text-align: center;
+}
