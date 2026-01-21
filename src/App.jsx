@@ -2,11 +2,6 @@ import {useState, useEffect} from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
-import video1 from '/MGE_STATUS.mp4'
-import video2 from '/MGEStatus3.mp4'
-import video3 from '/MGE23.mp4'
-import video4 from '/absoluteTerritory.mp4'
-import video5 from '/EmoWhat.mp4'
 function MyServise({ onClose }){
   return (
     <>
@@ -24,18 +19,21 @@ function MyServise({ onClose }){
 
 
 function HeyIUnderstandThatYouSeeMe(){
-  const videos = [video1, video2, video3, video4, video5]
-  const randomVideo = videos[Math.floor(Math.random() * videos.length)]
-
   return(
     
 <>
 
-<div className='chat'>
-   <video width="1080" height="1080" autoPlay loop>
-    <source src={randomVideo} type="video/mp4" />
-   </video>
-</div>
+<header className='navBar'>
+  <div className='logo'>TEST</div>
+  <nav className='nav-link'>
+    <a href="I.html">About me</a>
+    <a href = "#">Blog</a>
+    <a href = "#">all</a>
+
+  </nav>
+
+  
+  </header> 
 
 </>
 
